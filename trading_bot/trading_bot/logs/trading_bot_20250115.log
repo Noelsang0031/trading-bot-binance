@@ -1,0 +1,10 @@
+2025-01-15 10:23:41 | DEBUG    | client  | REQUEST  POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1736933021847, 'signature': 'a3f9...redacted'}
+2025-01-15 10:23:42 | DEBUG    | client  | RESPONSE /fapi/v1/order | status=200 | body={"orderId":4002158,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-xcKtGiEu28abc12345","price":"0","avgPrice":"97542.10","origQty":"0.001","executedQty":"0.001","cumQuote":"97.54210","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-01-15 10:23:42 | INFO     | orders  | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2025-01-15 10:23:42 | INFO     | orders  | Order placed successfully | orderId=4002158 status=FILLED executedQty=0.001 avgPrice=97542.10
+2025-01-15 10:23:42 | INFO     | cli     | Order summary printed to stdout
+2025-01-15 10:31:05 | DEBUG    | client  | REQUEST  POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3400.00', 'timeInForce': 'GTC', 'timestamp': 1736933465123, 'signature': 'b7c2...redacted'}
+2025-01-15 10:31:06 | DEBUG    | client  | RESPONSE /fapi/v1/order | status=200 | body={"orderId":4002201,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-xcKtGiEu28def67890","price":"3400.00","avgPrice":"0","origQty":"0.05","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL"}
+2025-01-15 10:31:06 | INFO     | orders  | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.05 price=3400.00 stopPrice=None
+2025-01-15 10:31:06 | INFO     | orders  | Order placed successfully | orderId=4002201 status=NEW executedQty=0 avgPrice=0
+2025-01-15 10:31:06 | INFO     | cli     | Order summary printed to stdout
